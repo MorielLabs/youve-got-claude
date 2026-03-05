@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- Background circle -->
+  <circle cx="100" cy="100" r="95" fill="#FFD700" stroke="#B8860B" stroke-width="3"/>
+
+  <!-- Running man silhouette (AIM-inspired) -->
+  <g transform="translate(60, 30) scale(0.8)">
+    <!-- Head -->
+    <circle cx="55" cy="25" r="18" fill="#1a1a1a"/>
+    <!-- Body -->
+    <path d="M55 43 L55 95" stroke="#1a1a1a" stroke-width="12" stroke-linecap="round"/>
+    <!-- Left arm (back) -->
+    <path d="M55 58 L25 78" stroke="#1a1a1a" stroke-width="10" stroke-linecap="round"/>
+    <!-- Right arm (forward) -->
+    <path d="M55 58 L85 48" stroke="#1a1a1a" stroke-width="10" stroke-linecap="round"/>
+    <!-- Left leg (back) -->
+    <path d="M55 95 L30 140" stroke="#1a1a1a" stroke-width="11" stroke-linecap="round"/>
+    <!-- Right leg (forward) -->
+    <path d="M55 95 L85 135" stroke="#1a1a1a" stroke-width="11" stroke-linecap="round"/>
+    <!-- Left foot -->
+    <path d="M30 140 L18 140" stroke="#1a1a1a" stroke-width="8" stroke-linecap="round"/>
+    <!-- Right foot -->
+    <path d="M85 135 L97 135" stroke="#1a1a1a" stroke-width="8" stroke-linecap="round"/>
+  </g>
+
+  <!-- Speech bubble -->
+  <g transform="translate(120, 15)">
+    <rect x="0" y="0" width="65" height="35" rx="8" fill="white" stroke="#1a1a1a" stroke-width="2"/>
+    <polygon points="5,35 15,45 20,35" fill="white" stroke="#1a1a1a" stroke-width="2"/>
+    <polygon points="7,34 15,43 19,34" fill="white"/>
+    <text x="32" y="23" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" font-weight="bold" fill="#1a1a1a">&gt;_</text>
+  </g>
+</svg>
